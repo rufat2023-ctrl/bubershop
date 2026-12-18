@@ -1,0 +1,7 @@
+{
+  "name": "rutari-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сайт барбершопа RUTARI: статическая страница и серверная функция заявок",
+  "engines": { "node": "20.x" }
+}
