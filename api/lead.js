@@ -30,10 +30,10 @@ module.exports = async (req, res) => {
   if (hits.size > 1000) hits.clear();
 
   const name = clean(b.name, 60);
-  const phone = clean(b.phone, 20);
+  const phone = clean(b.phone, 24);
   const master = clean(b.master, 40) || 'Любой мастер';
   const digits = phone.replace(/\D/g, '');
-  if (name.length < 2 || !/^[0-9+ \-]{10,20}$/.test(phone) || digits.length < 10 || digits.length > 15 || !b.consent) {
+  if (name.length < 2 || !/^[0-9+ ()\-]{10,24}$/.test(phone) || digits.length < 10 || digits.length > 15 || !b.consent) {
     return res.status(400).json({ ok: false, error: 'validation' });
   }
 

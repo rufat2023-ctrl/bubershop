@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bubershop.vercel.app/sitemap.xml
